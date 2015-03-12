@@ -1,3 +1,4 @@
 Sources
 
-[Architecture diagram]
+
+[[Architecture diagram|architecture.uml]]
